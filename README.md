@@ -163,11 +163,11 @@ The model is evaluated using:
 If you use this code in your research, please cite:
 
 ```bibtex
-@article{oubari2024gmrf,
+@article{oubari2025multi,
   title={Multi-Component VAE with Gaussian Markov Random Field},
-  author={Oubari, Fouad and El Baha, Mohamed and Meunier, Raphael and Decatoire, Rodrigue and Mougeot, Mathilde},
-  journal={Conference/Journal Name},
-  year={2024}
+  author={Oubari, Fouad and El-Baha, Mohamed and Meunier, Raphael and D{\'e}catoire, Rodrigue and Mougeot, Mathilde},
+  journal={arXiv preprint arXiv:2507.12165},
+  year={2025}
 }
 ```
 
